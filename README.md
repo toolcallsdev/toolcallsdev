@@ -22,4 +22,4 @@ Tor in Docker with a native menu-bar toggle. No kernel extension, no sudo, no ro
 
 Every repo here runs against my own work daily before it reaches you. When a run fails I write down what broke, then ship the fix as a rule the harness enforces. A note I promise to remember is not a fix.
 
-[x.com/toolcalls](https://x.com/toolcalls)
+[x.com/codeclawd](https://x.com/codeclawd)
