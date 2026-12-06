@@ -1,0 +1,13 @@
+<svg viewBox="0 0 840 128" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="toolcalls">
+  <line x1="0" y1="1" x2="840" y2="1" stroke="#d0d7de" stroke-width="1"/>
+  <line x1="0" y1="127" x2="840" y2="127" stroke="#d8dee4" stroke-width="1"/>
+  <g transform="translate(0, 32)">
+    <path d="M 10 2 L 2 2 L 2 34 L 10 34" fill="none" stroke="#1f2328" stroke-width="2.5" stroke-linecap="square"/>
+    <path d="M 28 2 L 36 2 L 36 34 L 28 34" fill="none" stroke="#1f2328" stroke-width="2.5" stroke-linecap="square"/>
+    <rect x="16" y="13" width="6" height="10" fill="#1f2328"/>
+  </g>
+  <text x="52" y="62" fill="#1f2328" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="38" font-weight="700" letter-spacing="-1.4">toolcalls</text>
+  <text x="54" y="92" fill="#59636e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5">Independent software. Local-first tools, macOS &amp; iOS apps, and dev utilities.</text>
+  <text x="840" y="60" text-anchor="end" fill="#656d76" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">@toolcallsdev</text>
+  <text x="840" y="80" text-anchor="end" fill="#656d76" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">x.com/toolcalls</text>
+</svg>
