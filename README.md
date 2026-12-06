@@ -1,40 +1,41 @@
-I write hooks and verification loops for coding agents, and I build small, self-hosted tools that I use every day.
+I build hooks and verification loops for coding agents, plus small self-hosted tools I use on my own machines.
 
-Claude Code, Codex and Kimi each run the same task. I publish the runs that fail.
-
-The tooling I build sits around the model rather than inside it. A hook fires before your prompt reaches the model and injects what you already decided. A grader with a fresh context reads the diff without ever seeing the conversation that produced it.
+I run the same task through Claude Code, Codex, and Kimi, then publish the runs that fail. Most of this work lives in the harness around the model: hooks that inject past decisions before a prompt runs, and graders with fresh context that review diffs blind to the chat history.
 
 ### Projects
 
-**[tapedeck](https://github.com/codeclawd/tapedeck)** · Rust
-A self-hosted music backend. Search YouTube Music and Spotify, stream without ads, and download straight into Navidrome. It has a web UI, an HTTP API and an MCP server, and needs no Google or Spotify account.
+**[tapedeck](https://github.com/toolcallsdev/tapedeck)** · Rust
+Self-hosted music backend for Navidrome. Searches YouTube Music and Spotify, streams ad-free, and downloads tracks through a web UI, HTTP API, or MCP server with no Google or Spotify account.
 
-**[clickwheel](https://github.com/codeclawd/clickwheel)** · Swift
-A 2016 iPhone SE turned back into an iPod: six words on the home screen and a music app that plays from tapedeck.
+**[clickwheel](https://github.com/toolcallsdev/clickwheel)** · Swift
+Turns a 2016 iPhone SE back into an iPod: six words on the home screen and a music player backed by tapedeck.
 
-**[fable-mode](https://github.com/codeclawd/fable-mode)** · Python
-Claude Code configuration that reproduces how Fable 5 works as an agent on Opus: a written playbook, verification hooks, and design and test skills. One clone, one install.
+**[fable-mode](https://github.com/toolcallsdev/fable-mode)** · Python
+Claude Code playbook, verification hooks, and skills modeled on Fable 5's working style so Opus and Sonnet follow the same discipline. One clone, one install.
 
-**[claude-recall](https://github.com/codeclawd/claude-recall)** · Python
-A memory-recall hook that puts your past decisions into the prompt. I built the vector-database version first, measured both, and tuned lexical search won on my notes. So it is one file, standard library only, with no MCP and no API calls.
+**[claude-recall](https://github.com/toolcallsdev/claude-recall)** · Python
+Memory-recall hook that injects past decisions into Claude Code prompts. I built a vector-DB version, benchmarked both on my vault, and kept the tuned lexical search: one Python file, stdlib, no MCP, no API calls.
 
-**[swapclean](https://github.com/codeclawd/swapclean)** · Shell
-Shows what is filling your Mac's swap and gets the space back. One bash file, safe by default.
+**[t3-mods](https://github.com/toolcallsdev/t3-mods)** · Shell
+Brings Claude Code plugin UI (status lines, toasts, and the prompt band) into the T3 Code desktop app on macOS across app updates.
 
-**[screenoff-mac](https://github.com/codeclawd/screenoff-mac)** · Swift
-Turns off your Mac's screen from the menu bar in one click while the Mac keeps running.
+**[usage-deck](https://github.com/toolcallsdev/usage-deck)** · TypeScript
+Claude Code mod displaying plan limits, context fill, and prompt-cache warmth above the prompt.
 
-**[usage-deck](https://github.com/codeclawd/usage-deck)** · TypeScript
-A Claude Code mod that shows plan limits, context fill and prompt-cache warmth above the prompt.
+**[screenoff-mac](https://github.com/toolcallsdev/screenoff-mac)** · Swift
+macOS menu bar app that puts your display to sleep in one click while the Mac keeps running.
+
+**[swapclean](https://github.com/toolcallsdev/swapclean)** · Shell
+Inspects what is filling macOS swap and reclaims the space. One bash file, safe defaults.
 
 ### Open-source contributions
 
-- **SimpleX Chat:** [#8454](https://github.com/simplex-chat/simplex-chat/pull/8454), a fix that keeps the iOS chat view updating when it builds with Xcode 27. Also reported a bug where the iOS notification and share extensions start with the previous network settings.
-- **BitChat:** reported a bug where a timed-out Noise handshake message resets the peer and silently loses the first direct message.
-- **T3 Code:** reported three bugs, including new threads that stay stuck on "Loading messages".
+- **SimpleX Chat:** [#8454](https://github.com/simplex-chat/simplex-chat/pull/8454), a fix keeping the iOS chat view updating under Xcode 27, plus a bug report on iOS notification and share extensions starting with stale network settings.
+- **BitChat:** reported a bug where a timed-out Noise handshake resets the peer and drops the first direct message.
+- **T3 Code:** reported three bugs, including new threads stuck on "Loading messages".
 
 ### How I work
 
-Every repo here runs against my own work daily before it reaches you. When a run fails I write down what broke, then ship the fix as a rule the harness enforces. A note I promise to remember is not a fix.
+I run every repo here on my own machines before I push it. When an agent run breaks, I log the failure and encode the fix as a hook or check the harness enforces.
 
-[x.com/codeclawd](https://x.com/codeclawd)
+[x.com/toolcalls](https://x.com/toolcalls)
