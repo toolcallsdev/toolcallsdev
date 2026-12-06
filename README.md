@@ -1,41 +1,36 @@
-I build hooks and verification loops for coding agents, plus small self-hosted tools I use on my own machines.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg">
+  <img alt="toolcalls" src="./assets/header-dark.svg" width="100%">
+</picture>
 
-I run the same task through Claude Code, Codex, and Kimi, then publish the runs that fail. Most of this work lives in the harness around the model: hooks that inject past decisions before a prompt runs, and graders with fresh context that review diffs blind to the chat history.
+I build small, local-first software that I run on my own machines: self-hosted media tools, native macOS and iOS apps, and utilities for coding agents.
 
-### Projects
+### Apps & Self-Hosted
 
-**[tapedeck](https://github.com/toolcallsdev/tapedeck)** · Rust
-Self-hosted music backend for Navidrome. Searches YouTube Music and Spotify, streams ad-free, and downloads tracks through a web UI, HTTP API, or MCP server with no Google or Spotify account.
+| Project | Stack | What it does |
+| :--- | :--- | :--- |
+| **[tapedeck](https://github.com/toolcallsdev/tapedeck)** | `Rust` | Self-hosted music backend for Navidrome. Streams ad-free and saves tracks to your library through a web UI, HTTP API, or MCP server. |
+| **[clickwheel](https://github.com/toolcallsdev/clickwheel)** | `Swift` | Turns a 2016 iPhone SE back into an iPod: six words on the home screen and a native player backed by tapedeck. |
+| **[screenoff-mac](https://github.com/toolcallsdev/screenoff-mac)** | `Swift` | macOS menu bar app to sleep your display in one click and control monitor brightness while the Mac keeps running. |
+| **[swapclean](https://github.com/toolcallsdev/swapclean)** | `Shell` | Shows what is filling macOS swap and reclaims the space. Single bash script, safe defaults. |
+| **[backrooms-desktop](https://github.com/toolcallsdev/backrooms-desktop)** | `macOS` | Desktop releases for [thebackrooms.app](https://thebackrooms.app) (plus [backrooms-status](https://github.com/toolcallsdev/backrooms-status)). |
 
-**[clickwheel](https://github.com/toolcallsdev/clickwheel)** · Swift
-Turns a 2016 iPhone SE back into an iPod: six words on the home screen and a music player backed by tapedeck.
+### Developer Tools
 
-**[fable-mode](https://github.com/toolcallsdev/fable-mode)** · Python
-Claude Code playbook, verification hooks, and skills modeled on Fable 5's working style so Opus and Sonnet follow the same discipline. One clone, one install.
+| Project | Stack | What it does |
+| :--- | :--- | :--- |
+| **[fable-mode](https://github.com/toolcallsdev/fable-mode)** | `Python` | Playbook and skills for Claude Code built around disciplined planning and independent verification. |
+| **[usage-deck](https://github.com/toolcallsdev/usage-deck)** | `TypeScript` | Displays plan limits, context fill, and prompt-cache warmth above the Claude Code prompt. |
+| **[t3-mods](https://github.com/toolcallsdev/t3-mods)** | `Shell` | Brings Claude Code plugin UI (status lines, toasts, prompt band) into the T3 Code desktop app on macOS. |
+| **[claude-recall](https://github.com/toolcallsdev/claude-recall)** | `Python` | Single-file lexical memory recall for Claude Code. Standard library only, no vector DB or MCP server. |
 
-**[claude-recall](https://github.com/toolcallsdev/claude-recall)** · Python
-Memory-recall hook that injects past decisions into Claude Code prompts. I built a vector-DB version, benchmarked both on my vault, and kept the tuned lexical search: one Python file, stdlib, no MCP, no API calls.
+### Open Source
 
-**[t3-mods](https://github.com/toolcallsdev/t3-mods)** · Shell
-Brings Claude Code plugin UI (status lines, toasts, and the prompt band) into the T3 Code desktop app on macOS across app updates.
+- **SimpleX Chat:** [#8454](https://github.com/simplex-chat/simplex-chat/pull/8454), fixed iOS chat view updates under Xcode 27, plus a bug report on iOS extensions reusing stale network settings.
+- **BitChat:** reported a Noise handshake timeout bug that resets the peer and drops the first direct message.
+- **T3 Code:** filed three bug reports, including new threads stalling on "Loading messages".
 
-**[usage-deck](https://github.com/toolcallsdev/usage-deck)** · TypeScript
-Claude Code mod displaying plan limits, context fill, and prompt-cache warmth above the prompt.
+---
 
-**[screenoff-mac](https://github.com/toolcallsdev/screenoff-mac)** · Swift
-macOS menu bar app that puts your display to sleep in one click while the Mac keeps running.
-
-**[swapclean](https://github.com/toolcallsdev/swapclean)** · Shell
-Inspects what is filling macOS swap and reclaims the space. One bash file, safe defaults.
-
-### Open-source contributions
-
-- **SimpleX Chat:** [#8454](https://github.com/simplex-chat/simplex-chat/pull/8454), a fix keeping the iOS chat view updating under Xcode 27, plus a bug report on iOS notification and share extensions starting with stale network settings.
-- **BitChat:** reported a bug where a timed-out Noise handshake resets the peer and drops the first direct message.
-- **T3 Code:** reported three bugs, including new threads stuck on "Loading messages".
-
-### How I work
-
-I run every repo here on my own machines before I push it. When an agent run breaks, I log the failure and encode the fix as a hook or check the harness enforces.
-
-[x.com/toolcalls](https://x.com/toolcalls)
+[x.com/toolcalls](https://x.com/toolcalls) · [thebackrooms.app](https://thebackrooms.app)
