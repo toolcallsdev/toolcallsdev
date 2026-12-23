@@ -10,7 +10,7 @@ I build small, local-first software that I run on my own machines: self-hosted m
 
 | Project | Stack | What it does |
 | :--- | :--- | :--- |
-| **[tapedeck](https://github.com/toolcallsdev/tapedeck)** | `Rust` | Self-hosted music backend for Navidrome. Streams ad-free and saves tracks to your library through a web UI, HTTP API, or MCP server. |
+| **[tapedeck](https://github.com/toolcallsdev/tapedeck)** | `Rust` `Python` | Self-hosted music app for YouTube Music and Navidrome. Play without ads or accounts, listen together with friends, and keep your history encrypted. |
 | **[clickwheel](https://github.com/toolcallsdev/clickwheel)** | `Swift` | Turns a 2016 iPhone SE back into an iPod: six words on the home screen and a native player backed by tapedeck. |
 | **[screenoff-mac](https://github.com/toolcallsdev/screenoff-mac)** | `Swift` | macOS menu bar app to sleep your display in one click and control monitor brightness while the Mac keeps running. |
 | **[swapclean](https://github.com/toolcallsdev/swapclean)** | `Shell` | Shows what is filling macOS swap and reclaims the space. Single bash script, safe defaults. |
